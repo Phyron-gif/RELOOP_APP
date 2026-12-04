@@ -148,7 +148,7 @@ Module guides: [Developer 1](docs/developer-1-guide.md) · [Developer 4](docs/de
 |---|---|---|
 | Developer 1 · Tracy-Phyron Jinor | 14 | 10 |
 | Developer 2 · Curtis Atudedam Asizem | 6 | 4 |
-| Developer 3 · Richmond Kojo Aboagye | 7 | 0 |
+| Developer 3 · Richmond Kojo Aboagye | 7 | 4 |
 | Developer 4 · Rydwan Elvis Da Silva | 19 | 5 |
 
 The full list, commit by commit, is in [docs/commit-history.md](docs/commit-history.md).
